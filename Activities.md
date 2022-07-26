@@ -1,5 +1,7 @@
 *This Wiki page posts activities that are led by or related to the Helio-KNOW project*
 
+***
+
 There is a broader effort that it is feeding into: *The Space Data Knowledge Commons*. There are several resources around it: 
 - [You can find the description in a publication here](https://knowledgestructure.pubpub.org/pub/space-knowledge-commons). It is part of a new [Space Collection](https://knowledgestructure.pubpub.org/space) on the open access publishing platform PubPub. Please contribute essays and pieces that can be living discussions of these ideas there. 
 - Two talks that describe the concept: 
